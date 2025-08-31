@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34309.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SaveAndWatch.Core", "SaveAndWatch.Core\SaveAndWatch.Core.csproj", "{9D50E6A6-7220-46E8-ABA2-CAD6F8652B16}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SaveAndWatch.Entity", "SaveAndWatch.Entity\SaveAndWatch.Entity.csproj", "{07A254A2-1143-4E0D-B8AD-2E3F94012966}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SaveAndWatch.DataAccess", "SaveAndWatch.DataAccess\SaveAndWatch.DataAccess.csproj", "{C09CFEC5-37CB-4540-9BDC-CB1FBB00284D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SaveAndWatch.BusinessLogic", "SaveAndWatch.BusinessLogic\SaveAndWatch.BusinessLogic.csproj", "{6F2205BE-B4C3-473D-8534-F755388E3EB5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{D072603B-0C4E-4304-9D73-B9B31BBC050A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UI", "UI", "{A83AF3C0-2449-45C3-9DFE-7FA9592FA7A1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SaveAndWatch.MVC", "SaveAndWatch.MVC\SaveAndWatch.MVC.csproj", "{601A382E-3326-44F5-936D-30ADE899146C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Api", "Api\Api.csproj", "{481D0ED9-90AB-4089-A3F5-BA5102A79249}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D50E6A6-7220-46E8-ABA2-CAD6F8652B16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D50E6A6-7220-46E8-ABA2-CAD6F8652B16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D50E6A6-7220-46E8-ABA2-CAD6F8652B16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D50E6A6-7220-46E8-ABA2-CAD6F8652B16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07A254A2-1143-4E0D-B8AD-2E3F94012966}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07A254A2-1143-4E0D-B8AD-2E3F94012966}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07A254A2-1143-4E0D-B8AD-2E3F94012966}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07A254A2-1143-4E0D-B8AD-2E3F94012966}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C09CFEC5-37CB-4540-9BDC-CB1FBB00284D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C09CFEC5-37CB-4540-9BDC-CB1FBB00284D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C09CFEC5-37CB-4540-9BDC-CB1FBB00284D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C09CFEC5-37CB-4540-9BDC-CB1FBB00284D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F2205BE-B4C3-473D-8534-F755388E3EB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F2205BE-B4C3-473D-8534-F755388E3EB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F2205BE-B4C3-473D-8534-F755388E3EB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F2205BE-B4C3-473D-8534-F755388E3EB5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{601A382E-3326-44F5-936D-30ADE899146C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{601A382E-3326-44F5-936D-30ADE899146C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{601A382E-3326-44F5-936D-30ADE899146C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{601A382E-3326-44F5-936D-30ADE899146C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{481D0ED9-90AB-4089-A3F5-BA5102A79249}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{481D0ED9-90AB-4089-A3F5-BA5102A79249}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{481D0ED9-90AB-4089-A3F5-BA5102A79249}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{481D0ED9-90AB-4089-A3F5-BA5102A79249}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{601A382E-3326-44F5-936D-30ADE899146C} = {A83AF3C0-2449-45C3-9DFE-7FA9592FA7A1}
+		{481D0ED9-90AB-4089-A3F5-BA5102A79249} = {D072603B-0C4E-4304-9D73-B9B31BBC050A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF43A645-1E2A-46B7-AB9B-2565AE692CC4}
+	EndGlobalSection
+EndGlobal

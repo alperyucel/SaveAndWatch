@@ -1,0 +1,50 @@
+﻿@model LoginModel
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="page-single" style="padding-top: 150px; padding-bottom: 100px;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-sm-12">
+                <div class="form-style-1 user-pro padding-10">
+                    <h4>Login to your account</h4>
+                    <form asp-controller="Account" asp-action="Login" method="post">
+                        @* <div asp-validation-summary="All" class="text-danger"></div> *@
+                        <div class="row">
+                            <div class="col-md-12 form-it">
+                                <label>Username</label>
+                                <span asp-validation-for="UserName" class="text-danger"></span>
+                                <input asp-for="UserName" type="text">                                 
+                            </div>
+                            <div class="col-md-12 form-it">
+                                <label>Password</label>
+                                <span asp-validation-for="Password" class="text-danger"></span>
+                                <input asp-for="Password" type="password">                                 
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12">
+                                <input class="submit" type="submit" value="Login">
+                            </div>
+                        </div>
+                        <div class="form-group mt-2">
+                            <label class="text-white" style="display: flex; align-items: center;" >
+                                <input asp-for="IsRemember" type="checkbox" class="checkbox" style="margin-right: 8px;" style="color: white;" />
+                                Beni Hatırla.
+                            </label>
+                          
+                            <a asp-controller="Account" asp-action="ForgotPassword" style="color: white;">Forgot Password</a>
+                        </div>
+
+                        <div class="row mt-3">
+                            <div class="col-md-12">
+                                <a asp-action="Register" class="text-white" style="color: white;">Don't have an account?</a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

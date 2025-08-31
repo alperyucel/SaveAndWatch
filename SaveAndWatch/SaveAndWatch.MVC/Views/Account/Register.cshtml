@@ -1,0 +1,51 @@
+﻿@model RegisterModel
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="page-single" style="padding-top: 150px; padding-bottom: 100px;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-sm-12">
+                <div class="form-style-1 user-pro padding-10">
+                    <h4>Create a new account</h4>
+                    <form asp-controller="Account" asp-action="Register" method="post">
+                        @* <div asp-validation-summary="All" class="text-danger"></div> *@
+                        <div class="row">
+                            <div class="col-md-12 form-it">
+                                <label>Username</label>
+                                <span asp-validation-for="UserName" class="text-danger"></span>
+                                <input asp-for="UserName" type="text">                                 
+                            </div>
+                            <div class="col-md-12 form-it">
+                                <label>Email</label>
+                                <span asp-validation-for="Email" class="text-danger"></span>
+                                <input asp-for="Email" type="email">                               
+                            </div>
+                            <div class="col-md-12 form-it">
+                                <label>Password</label>
+                                <span asp-validation-for="Password" class="text-danger"></span>
+                                <input asp-for="Password" type="password">                                
+                            </div>
+                            <div class="col-md-12 form-it">
+                                <label>Confirm Password</label>
+                                <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                                <input asp-for="ConfirmPassword" type="password">                                
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12">
+                                <input class="submit" type="submit" value="Register">
+                            </div>
+                        </div>
+                        <div class="row mt-3">
+                            <div class="col-md-12">
+                                <p>I have an account. => <a asp-controller="Account" asp-action="Login" style="color: white;">Login</a></p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

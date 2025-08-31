@@ -1,0 +1,73 @@
+﻿@model ProfileModel
+
+<div class="hero user-hero">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<div class="hero-ct">
+					<h1>@User.Identity.Name’s Profile</h1>
+					<ul class="breadcumb">
+						<li class="active"><a href="#">Home</a></li>
+						<li> <span class="ion-ios-arrow-right"></span>Profile</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="buster-light">
+	<div class="page-single">
+		<div class="container">
+			<div class="row ipad-width">
+				<div class="col-md-9 col-sm-12 col-xs-12">
+					<div class="form-style-1 user-pro" action="#">
+						<form asp-controller="Account" asp-action="ProfileUpdate" method="post" class="user">
+							<h4>Profile Settings</h4>
+							<div class="row">
+								<div class="col-md-6 form-it">
+									<label>Username</label>
+									<span asp-validation-for="UserName" class="text-danger"></span>
+									<input asp-for="UserName" type="text" placeholder="Username">
+								</div>
+								<div class="col-md-6 form-it">
+									<label>Email Address</label>
+									<span asp-validation-for="Email" class="text-danger"></span>
+									<input asp-for="Email" type="text" placeholder="Email">
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-md-6 form-it">
+									<label>Phone Number</label>
+									<span asp-validation-for="PhoneNumber" class="text-danger"></span>
+									<input asp-for=PhoneNumber type="text" placeholder="Phone">
+								</div>
+								<div class="col-md-6 form-it">
+									<label>Current Password</label>
+									<span asp-validation-for="CurrentPassword" class="text-danger"></span>
+									<input asp-for="CurrentPassword" type="text" placeholder="Current Password">
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-md-6 form-it">
+									<label>Password</label>
+									<span asp-validation-for="Password" class="text-danger"></span>
+									<input asp-for="Password" type="text" placeholder="Password">
+								</div>
+								<div class="col-md-6 form-it">
+									<label>Confirm Password</label>
+									<span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+									<input asp-for="ConfirmPassword" type="text" placeholder="Confirm Password">
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-md-2">
+									<button class="submit" type="submit">Save</button>
+								</div>
+							</div>
+						</form>						 
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

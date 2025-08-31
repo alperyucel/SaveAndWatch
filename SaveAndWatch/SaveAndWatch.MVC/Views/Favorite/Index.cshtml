@@ -1,0 +1,76 @@
+﻿@model List<FavoriteDTO>
+
+<div class="hero user-hero">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<div class="hero-ct">
+					<h1>@User.Identity.Name’s Favorite List</h1>
+					<ul class="breadcumb">
+						<li class="active"><a href="#">Home</a></li>
+						<li><span class="ion-ios-arrow-right"></span>Favorite movies</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="buster-light">
+	<div class="page-single userfav_list">
+		<div class="container">
+			<div class="row ipad-width2">
+				<div class="col-md-9 col-sm-12 col-xs-12">
+					<div class="topbar-filter user">
+						<label>Sort by:</label>
+						<a href="#" class="list"><i class="ion-ios-list-outline active"></i></a>
+						<a href="#" class="grid"><i class="ion-grid"></i></a>
+					</div>
+
+					<div class="flex-wrap-movielist user-fav-list">
+						@for (int i = 0; i < Model.Count; i++)
+						{
+							<div class="movie-item-style-2">
+								<img src="@Model[i].ImagePath" alt="">
+								<div class="mv-item-infor">
+									<h6><a href="#">@Model[i].MovieName <span>(Yıl Bilgisi)</span></a></h6>
+									<p class="rate"><i class="ion-android-star"></i><span>8.1</span> /10</p>
+									<p class="describe">@Model[i].MovieDescription</p>
+									<p class="run-time"> Run Time: 2h21’ . <span>MMPA: PG-13 </span> . <span>Release: 1 May 2015</span></p>
+									<p>Director: <a href="#">Yönetmen Bilgisi</a></p>
+									<p>Stars: <a href="#">Oyuncular</a></p>
+									<form asp-controller="Favorite" asp-action="DeleteFavorite" asp-route-id="@Model[i].Id" method="post">							 
+										<button type="submit" class="btn btn-sm btn-danger mt-2">
+											<i class="ion-close-circled"></i> Favorilerden Çıkar
+										</button>
+									</form>
+								</div>
+							</div>
+						}
+					</div>
+
+					<div class="topbar-filter">
+						 
+
+						<div class="pagination2">
+							<span>Page 1 of 2:</span>
+							<a class="active" href="#">1</a>
+							<a href="#">2</a>
+							<a href="#">3</a>
+							<a href="#">...</a>
+							<a href="#">78</a>
+							<a href="#">79</a>
+							<a href="#"><i class="ion-arrow-right-b"></i></a>
+						</div>
+					</div>
+					@if (Model.Count <= 0)
+					{
+						<tr>
+							<center><h3>Favorite Empty!</h3></center>
+						</tr>
+					}
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

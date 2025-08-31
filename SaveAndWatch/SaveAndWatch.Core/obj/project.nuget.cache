@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "i4pUOyDJZIGfCeL+wwRfgFXOF3KCnzY1Hb7+dtxzc0rk8Z+/RV5YUT4m/og3ZLIy9/K7l43rsQ/Ow8MYPd2jDA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Alper\\Desktop\\SaveAndWatch\\SaveAndWatch\\SaveAndWatch.Core\\SaveAndWatch.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alper\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.7\\microsoft.extensions.configuration.abstractions.9.0.7.nupkg.sha512",
+    "C:\\Users\\Alper\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.7\\microsoft.extensions.primitives.9.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
